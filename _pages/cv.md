@@ -75,7 +75,12 @@ Teaching
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
+
   
-Service and leadership
+Commitment & Professional Development
 ======
-* Currently signed in to 43 different slack teams
+* Vice-chair, SLU Post-doc Association (SLUPA), _(2025-2027)_
+* Non-permanent representative, Ecology, Systematic, Evolution lab (ESE), _(2023-2024)_
+* Organizing member, Workshop: ”Young researchers in urban ecology”
+* PhD. students representative, Graduate school, _(2021-2024)_
+* Commitment to making science accessible to the general public, Various institutions, _(2021-2024)_
