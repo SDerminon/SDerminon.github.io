@@ -11,33 +11,52 @@ redirect_from:
 
 Current position
 ======
-* Post-doctoral position in Ecology and Crop production
+* Post-doctoral position in Ecology and Crop production - _Role of biodiversity and landscape for crop yield and its reliability under disturbance_
+  * Ecology department, Swedish University of Agricultural Sciences (SLU), Sweden - 2025 - 2027 (planned)
+  * Advisors: Giulia VICO, Riccardo BOMMARCO
+
 
 Education
 ======
-* Ph.D in urban ecology, Paris-Saclay University, France, 2024
-  * "Influence of urbanisation on biodiversity: spatio-temporal dynamics of plants and birds in changing cities"
-  *  Advisors: François CHIRON, Audrey MURATET, Pierre-Alexis HERRAULT
+* Ph.D in urban ecology - _Influence of urbanisation on biodiversity: spatio-temporal dynamics of plants and birds in changing cities_
+  * Paris-Saclay University, France, 2024
+  * Advisors: François CHIRON, Audrey MURATET, Pierre-Alexis HERRAULT
+
 * Master Degree in Engineering for Urban Green Spaces, AgroParisTech, 2021
-  * Technical, social and environmental approaches to the design and rehabilitation of sustainable urban spaces 
+
 * Master Degree in Engineering, department ”Environmental science”, Ecole polytechnique, 2021
-  * Ecology, Fluid Mechanics & Climatology, Applied Mathematics, Computer Science & Modelling 
+
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* **Research engineer** - Ecology, Systematic, Evolution Lab (ESE)
+  * Paris-Saclay University (France) - 2020-2021 (Nine months)
+  * Bibliographical synthesis, interviews with municipal managers
+
+* **Ms1 & Ms2 internships**
+  * Université de Montpellier (FRANCE) - MARine Biodiversity, Exploitation & Conservation lab (Marbec) - 2019 (Five months)
+     * Advisor: David MOUILLOT
+  * Agro ParisTech (FRANCE) - 2020 (Six months)
+     * Advisors: Christine AUBRY, Badis MERAD 
+
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Statistical Analysis:**
+  Experienced in multiple linear regression, GLMs, GLMMs, GAMs, hierarchical partitioning, model ranking and selection, and model performance assessment
+* **Big Data Analysis:**
+  Proficient with big datasets, especially from citizen science programs or european data (FADN).
+  Skilled in organizing, cleaning data, and addressing biases. Practiced in multidimensional analysis.
+* **Programming :**
+  Expert in R, with experience in Python. Tidyverse, dplyr and ggplot enthusiast.
+  Adept at learning new languages for specific tasks, such as JavaScript for the Google Earth Engine API.
+* **Spatial Data Handling & Analysis:**
+  Skilled in QGis and in spatial analysis with R (SF and Raster packages).
+  Comfortable with vector and raster data, experienced in computing vegetation indices like NDVI.
+  Experience in handling spatial autocorrelation and spatially structured random effects.
+* **Spatio-Temporal Approach of Ecology:**
+  Strong background in temporal ecological studies. Experienced in describing landscape through temporal trajectories, and in handling multicollinearity in data.
+
 
 Publications
 ======
