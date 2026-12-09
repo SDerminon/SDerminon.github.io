@@ -10,6 +10,7 @@ location: "Stockholm, Sweden"
 
 Session: Climate change ecology 
 ----
+[Conference Program](https://nordicsocietyoikos.glueup.com/event/swedish-oikos-meeting-2025-121996/#download-programme--map)
 
 Abstract:
 ----
