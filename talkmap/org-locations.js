@@ -5,14 +5,14 @@ var addressPoints = [
     7.7507127
   ],
   [
-    "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
-    37.8708393,
-    -122.272863
-  ],
-  [
     "Time in urban ecology: Effect of urban trajectories on bird and plant population trends.<br />Swedish Museum of Natural History; Stockholm, Sweden",
     59.3251172,
     18.0710935
+  ],
+  [
+    "From city mouse to country mouse: Landscape influences on urban communities, and now, on European crop yields<br />Department of Ecology, SLU; Uppsala, Sweden",
+    59.8586126,
+    17.6387436
   ],
   [
     "Time travel in landscape ecology: Archive aerial images and texture-based indices reveal past urban land<br />Belmerolo Complex, Bologna; Bologna, Italy",
