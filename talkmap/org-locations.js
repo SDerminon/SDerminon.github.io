@@ -5,11 +5,6 @@ var addressPoints = [
     -122.272863
   ],
   [
-    "Talk 2 on Relevant Topic in Your Field<br />London School of Testing; London, UK",
-    51.5074456,
-    -0.1277653
-  ],
-  [
     "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
     34.0536923,
     -118.2427676
@@ -18,5 +13,10 @@ var addressPoints = [
     "Time in urban ecology: Effect of urban trajectories on bird and plant population trends.<br />Swedish Museum of Natural History; Stockholm, Sweden",
     59.3251172,
     18.0710935
+  ],
+  [
+    "Time travel in landscape ecology: Archive aerial images and texture-based indices reveal past urban land<br />Belmerolo Complex, Bologna; Bologna, Italy",
+    44.4938203,
+    11.3426327
   ]
 ];
