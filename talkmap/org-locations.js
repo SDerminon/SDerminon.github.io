@@ -1,13 +1,13 @@
 var addressPoints = [
   [
+    "The texture of aerial archives to understand the effects of history on plant and bird communities in urban environments<br />Laboratoire Image Ville Environnement (LIVE), Universit\u00e9 de Strasbourg; Strasbourg, France",
+    48.584614,
+    7.7507127
+  ],
+  [
     "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
     37.8708393,
     -122.272863
-  ],
-  [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536923,
-    -118.2427676
   ],
   [
     "Time in urban ecology: Effect of urban trajectories on bird and plant population trends.<br />Swedish Museum of Natural History; Stockholm, Sweden",
