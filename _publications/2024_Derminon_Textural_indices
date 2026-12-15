@@ -6,7 +6,7 @@ permalink: /publication/2024_Derminon_Textural_indices
 excerpt: '
 **Abstract:**
 
-This method utilizes Gray-level Co-occurrence Matrix (GLCM) texture indices computed from black-and-white orthophotographs to construct continuous metrics of landscape composition. Metrics were first developed using present-day data, i.e., 2015, and calibrated with categorical land cover maps of the Strasbourg Eurometropolis, France. 
+This method utilizes Gray-level Co-occurrence Matrix (GLCM) texture indices computed from black-and-white orthophotographs to construct continuous metrics of landscape composition. Metrics were first developed using present-day data, i.e., 2015, and calibrated with categorical land cover maps of the Strasbourg Eurometropolis, France. Subsequently, these metrics were applied to historical orthophotographs from 1966, 1976, 1986, and 2000. Plant and bird data from research and citizen science programs were used to estimate the time delay with which these communities respond to evolutions in built areas and high vegetation. 
 '
 
 date: 2024-04-04
