@@ -13,8 +13,8 @@ This method utilizes Gray-level Co-occurrence Matrix (GLCM) texture indices comp
 Obtained texture-based models reveal that built areas exhibit high contrast and homogeneity, depicted through a linear relation, and that high vegetation displays low pixel brightness and high brightness diversity, better described via a nonlinear model. We successfully applied those findings to historical orthophotographs, and revealed dependencies on landscape composition up to 50 years ago for plants and up to 30 years ago for birds, with the time lag and the influence of built and high vegetation areas depending on the selected biodiversity indices. 
 
 These results demonstrate the utility of archive black-and-white orthophotographs’ texture indices for describing urban landscapes over the past five decades, making them valuable tools for ecological research. These indices are more accessible than categorical data like land cover maps for past years. They have the potential to greatly benefit future studies investigating time lags in landscape ecology, simplifying access to historical landscape features and contributing to sustainable urban planning efforts. 
-
 '
+
 date: 2024-04-04
 venue: 'Ecological Indicators'
 paperurl: 'https://SDerminon.github.io/files/2024_Derminon_Textural_indices.pdf'
